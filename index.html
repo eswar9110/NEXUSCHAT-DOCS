@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>NexusChat — One Platform. Every Community.</title>
+<meta name="description" content="NexusChat is the AI-powered communication platform built for gamers, startups, enterprises, educators and creators — unified into one ecosystem." />
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<!-- AOS -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/AOS/2.3.4/aos.css" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===================== CURSOR GLOW ===================== -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- ===================== SCROLL PROGRESS BAR ===================== -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- ===================== NAVBAR ===================== -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo">
+      <span class="logo-mark"><i class="fa-solid fa-circle-nodes"></i></span>
+      <span class="logo-text">Nexus<span class="accent">Chat</span></span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+      <a href="#who" data-slide="01">Product</a>
+      <a href="#features" data-slide="02">Features</a>
+      <a href="#architecture" data-slide="03">Architecture</a>
+      <a href="#business" data-slide="04">Business</a>
+      <a href="#roadmap" data-slide="05">Roadmap</a>
+      <a href="#invest" data-slide="06">Invest</a>
+      <a href="#contact" data-slide="07">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <span class="slide-indicator"><span id="slideNum">01</span>/<span id="slideTotal">08</span></span>
+      <button class="icon-btn" id="themeToggle" title="Toggle theme" aria-label="Toggle theme">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+      <button class="icon-btn" id="fullscreenToggle" title="Toggle fullscreen" aria-label="Toggle fullscreen">
+        <i class="fa-solid fa-expand"></i>
+      </button>
+      <button class="nav-cta" id="navCta">Explore <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+
+    <button class="nav-burger" id="navBurger" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+  </div>
+</header>
+
+<!-- keyboard hint -->
+<div class="kbd-hint" id="kbdHint"><i class="fa-solid fa-keyboard"></i> Use <kbd>↑</kbd><kbd>↓</kbd> or scroll to navigate</div>
+
+<main id="slides">
+
+<!-- ===================== 00 HERO ===================== -->
+<section class="slide hero" id="hero" data-title="Welcome">
+  <canvas id="constellation"></canvas>
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
+  <div class="grid-overlay"></div>
+
+  <div class="hero-content">
+    <div class="eyebrow" data-aos="fade-down">
+      <span class="dot-live"></span> Now in private beta · Built for everyone who talks for a living
+    </div>
+
+    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="100">
+      Nexus<span class="accent">Chat</span>
+    </h1>
+
+    <p class="hero-tagline" data-aos="fade-up" data-aos-delay="200">
+      Built for Gamers. Designed for Teams. Ready for Everyone.
+    </p>
+
+    <p class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+      The next-generation communication platform combining gaming communities, startup collaboration,
+      business communication, AI productivity, and enterprise security — in one connected ecosystem.
+    </p>
+
+    <div class="hero-actions" data-aos="fade-up" data-aos-delay="400">
+      <button class="btn btn-primary" data-goto="who">
+        <span>Explore Platform</span>
+        <i class="fa-solid fa-arrow-right"></i>
+      </button>
+      <button class="btn btn-glass" id="watchDemoBtn">
+        <i class="fa-solid fa-circle-play"></i>
+        <span>Watch Demo</span>
+      </button>
+      <button class="btn btn-ghost" id="downloadProposalBtn">
+        <i class="fa-solid fa-file-arrow-down"></i>
+        <span>Download Proposal</span>
+      </button>
+    </div>
+
+    <div class="hero-stats" data-aos="fade-up" data-aos-delay="500">
+      <div class="stat">
+        <span class="stat-num" data-count="12400">0</span>
+        <span class="stat-label">Communities</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="3200">0</span>
+        <span class="stat-label">Teams &amp; Companies</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="2100000">0</span>
+        <span class="stat-label">Active Users</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="48000000">0</span>
+        <span class="stat-label">AI Requests / mo</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num" data-count="9999" data-suffix="%" data-decimal="2">0</span>
+        <span class="stat-label">Uptime</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue" id="scrollCue">
+    <span>Scroll to begin the story</span>
+    <i class="fa-solid fa-chevron-down"></i>
+  </div>
+</section>
+
+<!-- ===================== 01 WHO IS NEXUSCHAT ===================== -->
+<section class="slide section-pad" id="who" data-title="Who is NexusChat">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>01</span> The Product</div>
+    <h2 class="section-title" data-aos="fade-up">One ecosystem.<br/>Every kind of conversation.</h2>
+    <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
+      NexusChat is an AI-powered communication platform that unifies gaming communities, startup collaboration,
+      enterprise communication, education, and creator communities into a single ecosystem. Unlike platforms
+      that serve one audience and bolt features onto the rest, NexusChat was built from day one as
+      <strong>one product for everyone who needs to talk, organize, and build together.</strong>
+    </p>
+
+    <div class="who-grid">
+      <div class="who-card glass" data-aos="fade-up">
+        <i class="fa-solid fa-gamepad"></i>
+        <h3>Gaming-grade</h3>
+        <p>Voice latency, clan tooling and tournament infrastructure built for competitive communities.</p>
+      </div>
+      <div class="who-card glass" data-aos="fade-up" data-aos-delay="100">
+        <i class="fa-solid fa-building"></i>
+        <h3>Enterprise-ready</h3>
+        <p>SSO, audit logs, compliance and role-based access that pass a security review on day one.</p>
+      </div>
+      <div class="who-card glass" data-aos="fade-up" data-aos-delay="200">
+        <i class="fa-solid fa-brain"></i>
+        <h3>AI-native</h3>
+        <p>Summarization, translation, search and moderation woven into every channel, not bolted on.</p>
+      </div>
+      <div class="who-card glass" data-aos="fade-up" data-aos-delay="300">
+        <i class="fa-solid fa-layer-group"></i>
+        <h3>One identity</h3>
+        <p>A single account moves fluidly between your guild, your startup, your classroom and your fans.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 02 PROBLEM ===================== -->
+<section class="slide section-pad alt-bg" id="problem" data-title="The Problem">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>02</span> The Problem</div>
+    <h2 class="section-title" data-aos="fade-up">Everyone is stitching<br/>five tools together.</h2>
+    <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
+      Every audience we spoke with described the same pain in different words: too many disconnected tools,
+      none of them built for how they actually work.
+    </p>
+
+    <div class="problem-grid">
+      <div class="problem-card" data-aos="fade-up">
+        <i class="fa-solid fa-gamepad"></i>
+        <h4>Gamers</h4>
+        <ul><li>Poor server organization</li><li>Too many disconnected tools</li></ul>
+      </div>
+      <div class="problem-card" data-aos="fade-up" data-aos-delay="80">
+        <i class="fa-solid fa-briefcase"></i>
+        <h4>Businesses</h4>
+        <ul><li>Expensive collaboration software</li><li>Seat-based pricing that punishes growth</li></ul>
+      </div>
+      <div class="problem-card" data-aos="fade-up" data-aos-delay="160">
+        <i class="fa-solid fa-rocket"></i>
+        <h4>Startups</h4>
+        <ul><li>Communication fragmented across apps</li><li>No single source of truth</li></ul>
+      </div>
+      <div class="problem-card" data-aos="fade-up" data-aos-delay="240">
+        <i class="fa-solid fa-users"></i>
+        <h4>Communities</h4>
+        <ul><li>Weak moderation tools</li><li>Manual, volunteer-run safety</li></ul>
+      </div>
+      <div class="problem-card" data-aos="fade-up" data-aos-delay="320">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <h4>Education</h4>
+        <ul><li>Low student engagement</li><li>Disconnected from how students already talk</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 03 SOLUTION ===================== -->
+<section class="slide section-pad" id="solution" data-title="The Solution">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>03</span> The Solution</div>
+    <h2 class="section-title" data-aos="fade-up">One platform.<br/>Every problem, solved once.</h2>
+
+    <div class="compare-table glass" data-aos="fade-up">
+      <div class="compare-row compare-head">
+        <div></div>
+        <div class="compare-before">Before NexusChat</div>
+        <div class="compare-after">With NexusChat</div>
+      </div>
+      <div class="compare-row" data-aos="fade-up">
+        <div class="compare-topic"><i class="fa-solid fa-toolbox"></i> Tooling</div>
+        <div class="compare-before">5–7 disconnected apps</div>
+        <div class="compare-after">One unified workspace</div>
+      </div>
+      <div class="compare-row" data-aos="fade-up" data-aos-delay="60">
+        <div class="compare-topic"><i class="fa-solid fa-shield-halved"></i> Moderation</div>
+        <div class="compare-before">Manual, volunteer-run</div>
+        <div class="compare-after">AI moderation, always on</div>
+      </div>
+      <div class="compare-row" data-aos="fade-up" data-aos-delay="120">
+        <div class="compare-topic"><i class="fa-solid fa-coins"></i> Cost</div>
+        <div class="compare-before">Per-seat, stacked subscriptions</div>
+        <div class="compare-after">Transparent, usage-aligned tiers</div>
+      </div>
+      <div class="compare-row" data-aos="fade-up" data-aos-delay="180">
+        <div class="compare-topic"><i class="fa-solid fa-wand-magic-sparkles"></i> Productivity</div>
+        <div class="compare-before">Manual notes &amp; recaps</div>
+        <div class="compare-after">AI summaries, search &amp; translation</div>
+      </div>
+      <div class="compare-row" data-aos="fade-up" data-aos-delay="240">
+        <div class="compare-topic"><i class="fa-solid fa-lock"></i> Security</div>
+        <div class="compare-before">Inconsistent, bolted-on</div>
+        <div class="compare-after">Enterprise-grade by default</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 04 TARGET USERS ===================== -->
+<section class="slide section-pad alt-bg" id="users" data-title="Who it's for">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>04</span> Built For</div>
+    <h2 class="section-title" data-aos="fade-up">Five worlds. One login.</h2>
+
+    <div class="users-grid">
+      <div class="user-card glass" data-aos="fade-up">
+        <div class="user-icon"><i class="fa-solid fa-gamepad"></i></div>
+        <h3>Gaming</h3>
+        <div class="tag-row">
+          <span class="tag">Minecraft</span><span class="tag">FiveM</span><span class="tag">Valorant</span>
+          <span class="tag">PUBG</span><span class="tag">Free Fire</span><span class="tag">Esports</span>
+        </div>
+      </div>
+      <div class="user-card glass" data-aos="fade-up" data-aos-delay="80">
+        <div class="user-icon"><i class="fa-solid fa-building"></i></div>
+        <h3>Business</h3>
+        <div class="tag-row">
+          <span class="tag">Startups</span><span class="tag">Enterprises</span><span class="tag">Remote Teams</span>
+          <span class="tag">HR</span><span class="tag">Marketing</span>
+        </div>
+      </div>
+      <div class="user-card glass" data-aos="fade-up" data-aos-delay="160">
+        <div class="user-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+        <h3>Education</h3>
+        <div class="tag-row">
+          <span class="tag">Schools</span><span class="tag">Colleges</span><span class="tag">Online Learning</span>
+        </div>
+      </div>
+      <div class="user-card glass" data-aos="fade-up" data-aos-delay="240">
+        <div class="user-icon"><i class="fa-solid fa-video"></i></div>
+        <h3>Creators</h3>
+        <div class="tag-row">
+          <span class="tag">YouTubers</span><span class="tag">Streamers</span><span class="tag">Influencers</span>
+        </div>
+      </div>
+      <div class="user-card glass" data-aos="fade-up" data-aos-delay="320">
+        <div class="user-icon"><i class="fa-solid fa-people-group"></i></div>
+        <h3>Communities</h3>
+        <div class="tag-row">
+          <span class="tag">NGOs</span><span class="tag">Open Source</span><span class="tag">Fan Clubs</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 05 FEATURES ===================== -->
+<section class="slide section-pad" id="features" data-title="Features">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>05</span> Feature Showcase</div>
+    <h2 class="section-title" data-aos="fade-up">Everything you need.<br/>Nothing you have to bolt on.</h2>
+
+    <div class="feature-tabs" data-aos="fade-up">
+      <button class="tab-btn active" data-tab="comm">Communication</button>
+      <button class="tab-btn" data-tab="voice">Voice &amp; Video</button>
+      <button class="tab-btn" data-tab="gaming">Gaming</button>
+      <button class="tab-btn" data-tab="startup">Startup</button>
+      <button class="tab-btn" data-tab="enterprise">Enterprise</button>
+      <button class="tab-btn" data-tab="ai">AI</button>
+    </div>
+
+    <div class="tab-panels">
+      <div class="tab-panel active" id="panel-comm">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-comments"></i><span>Real-Time Chat</span></div>
+          <div class="feature-item"><i class="fa-solid fa-envelope"></i><span>Direct Messages</span></div>
+          <div class="feature-item"><i class="fa-solid fa-users-rectangle"></i><span>Group Chats</span></div>
+          <div class="feature-item"><i class="fa-solid fa-code-branch"></i><span>Threads</span></div>
+          <div class="feature-item"><i class="fa-solid fa-square-poll-vertical"></i><span>Polls</span></div>
+          <div class="feature-item"><i class="fa-solid fa-bullhorn"></i><span>Announcements</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-voice">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-microphone"></i><span>Voice Channels</span></div>
+          <div class="feature-item"><i class="fa-solid fa-walkie-talkie"></i><span>Push-to-Talk</span></div>
+          <div class="feature-item"><i class="fa-solid fa-wave-square"></i><span>Noise Suppression</span></div>
+          <div class="feature-item"><i class="fa-solid fa-video"></i><span>HD Meetings</span></div>
+          <div class="feature-item"><i class="fa-solid fa-desktop"></i><span>Screen Sharing</span></div>
+          <div class="feature-item"><i class="fa-solid fa-circle-dot"></i><span>Recording</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-gaming">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-trophy"></i><span>Tournament Management</span></div>
+          <div class="feature-item"><i class="fa-solid fa-shield-cat"></i><span>Clan Management</span></div>
+          <div class="feature-item"><i class="fa-solid fa-chess-rook"></i><span>Guild Management</span></div>
+          <div class="feature-item"><i class="fa-solid fa-calendar-check"></i><span>Match Scheduling</span></div>
+          <div class="feature-item"><i class="fa-solid fa-signal"></i><span>Rich Presence</span></div>
+          <div class="feature-item"><i class="fa-solid fa-calendar-days"></i><span>Community Events</span></div>
+          <div class="feature-item"><i class="fa-solid fa-ranking-star"></i><span>Leaderboards</span></div>
+          <div class="feature-item"><i class="fa-solid fa-chart-line"></i><span>Server Analytics</span></div>
+          <div class="feature-item"><i class="fa-solid fa-music"></i><span>Music Bots</span></div>
+          <div class="feature-item"><i class="fa-solid fa-plug"></i><span>Game Integrations</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-startup">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-building-user"></i><span>Team Workspaces</span></div>
+          <div class="feature-item"><i class="fa-solid fa-sitemap"></i><span>Department Channels</span></div>
+          <div class="feature-item"><i class="fa-solid fa-door-open"></i><span>Meeting Rooms</span></div>
+          <div class="feature-item"><i class="fa-solid fa-flag-checkered"></i><span>Sprint Planning</span></div>
+          <div class="feature-item"><i class="fa-solid fa-robot"></i><span>AI Meeting Notes</span></div>
+          <div class="feature-item"><i class="fa-solid fa-file-lines"></i><span>Shared Documents</span></div>
+          <div class="feature-item"><i class="fa-solid fa-list-check"></i><span>Task Collaboration</span></div>
+          <div class="feature-item"><i class="fa-solid fa-calendar"></i><span>Calendar</span></div>
+          <div class="feature-item"><i class="fa-solid fa-chalkboard"></i><span>Whiteboard</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-enterprise">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-user-shield"></i><span>Role Management</span></div>
+          <div class="feature-item"><i class="fa-solid fa-clipboard-list"></i><span>Audit Logs</span></div>
+          <div class="feature-item"><i class="fa-solid fa-key"></i><span>SSO Ready</span></div>
+          <div class="feature-item"><i class="fa-solid fa-chart-pie"></i><span>Analytics</span></div>
+          <div class="feature-item"><i class="fa-solid fa-scale-balanced"></i><span>Compliance</span></div>
+          <div class="feature-item"><i class="fa-solid fa-shield-halved"></i><span>Security Policies</span></div>
+        </div>
+      </div>
+      <div class="tab-panel" id="panel-ai">
+        <div class="feature-grid">
+          <div class="feature-item"><i class="fa-solid fa-comment-dots"></i><span>AI Chat Assistant</span></div>
+          <div class="feature-item"><i class="fa-solid fa-language"></i><span>AI Translation</span></div>
+          <div class="feature-item"><i class="fa-solid fa-file-shield"></i><span>AI Meeting Summary</span></div>
+          <div class="feature-item"><i class="fa-solid fa-microphone-lines"></i><span>AI Voice Transcription</span></div>
+          <div class="feature-item"><i class="fa-solid fa-magnifying-glass"></i><span>AI Search</span></div>
+          <div class="feature-item"><i class="fa-solid fa-user-shield"></i><span>AI Moderation</span></div>
+          <div class="feature-item"><i class="fa-solid fa-bell"></i><span>Smart Notifications</span></div>
+          <div class="feature-item"><i class="fa-solid fa-book-open"></i><span>AI Knowledge Assistant</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 06 UI SHOWCASE ===================== -->
+<section class="slide section-pad alt-bg" id="ui" data-title="Product Preview">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>06</span> Product Preview</div>
+    <h2 class="section-title" data-aos="fade-up">A workspace that adapts<br/>to whoever is in it.</h2>
+
+    <div class="mockup-wrap" data-aos="zoom-in">
+      <div class="mockup glass">
+        <div class="mockup-titlebar">
+          <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
+          <span class="mockup-url"><i class="fa-solid fa-lock"></i> app.nexuschat.io</span>
+          <div class="mockup-search"><i class="fa-solid fa-magnifying-glass"></i> Search</div>
+        </div>
+        <div class="mockup-body">
+          <aside class="mockup-servers">
+            <div class="server-icon active"><i class="fa-solid fa-gamepad"></i></div>
+            <div class="server-icon"><i class="fa-solid fa-rocket"></i></div>
+            <div class="server-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+            <div class="server-icon"><i class="fa-solid fa-video"></i></div>
+            <div class="server-icon add"><i class="fa-solid fa-plus"></i></div>
+          </aside>
+          <aside class="mockup-channels">
+            <div class="channel-group">TEXT CHANNELS</div>
+            <div class="channel"># general</div>
+            <div class="channel active"># strategy</div>
+            <div class="channel"># clips</div>
+            <div class="channel-group">VOICE</div>
+            <div class="channel"><i class="fa-solid fa-volume-high"></i> Squad Voice <span class="voice-users">4</span></div>
+          </aside>
+          <section class="mockup-chat">
+            <div class="chat-msg">
+              <div class="avatar">A</div>
+              <div><strong>Aria</strong> <span class="msg-time">9:41 AM</span><p>Scrim's at 8, who's in?</p></div>
+            </div>
+            <div class="chat-msg">
+              <div class="avatar">K</div>
+              <div><strong>Kael</strong> <span class="msg-time">9:42 AM</span><p>In. AI already summarized last night's VOD into 4 bullet points 🔥</p></div>
+            </div>
+            <div class="ai-suggestion"><i class="fa-solid fa-wand-magic-sparkles"></i> AI: Suggested time 8:00 PM works for 6/7 members</div>
+          </section>
+          <aside class="mockup-members">
+            <div class="channel-group">ONLINE — 4</div>
+            <div class="member"><span class="member-dot"></span> Aria</div>
+            <div class="member"><span class="member-dot"></span> Kael</div>
+            <div class="member"><span class="member-dot"></span> Noor</div>
+            <div class="member"><span class="member-dot"></span> Theo</div>
+          </aside>
+        </div>
+      </div>
+    </div>
+
+    <p class="mockup-caption" data-aos="fade-up">One interface. Server list on the left, AI woven through every conversation — whether it's a raid night or a board meeting.</p>
+  </div>
+</section>
+
+<!-- ===================== 07 TECH STACK ===================== -->
+<section class="slide section-pad" id="tech" data-title="Technology">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>07</span> Technology</div>
+    <h2 class="section-title" data-aos="fade-up">Built on infrastructure<br/>that scales like the communities on it.</h2>
+
+    <div class="tech-grid">
+      <div class="tech-card glass" data-aos="fade-up"><i class="fa-solid fa-display"></i><h4>Frontend</h4><p>React, TypeScript, WebSockets</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="60"><i class="fa-solid fa-server"></i><h4>Backend</h4><p>Node.js, Go microservices</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-database"></i><h4>Database</h4><p>PostgreSQL, Redis, Vector DB</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="180"><i class="fa-solid fa-cloud"></i><h4>Cloud</h4><p>AWS multi-region deployment</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="240"><i class="fa-solid fa-tower-broadcast"></i><h4>Voice Infra</h4><p>WebRTC + custom SFU mesh</p></div>
+      <div class="tech-card glass" data-aos="fade-up"><i class="fa-solid fa-mobile-screen"></i><h4>Mobile</h4><p>React Native, native modules</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="60"><i class="fa-solid fa-desktop"></i><h4>Desktop</h4><p>Electron + native shells</p></div>
+      <div class="tech-card glass" data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-infinity"></i><h4>DevOps</h4><p>Kubernetes, Terraform, CI/CD</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 08 ARCHITECTURE ===================== -->
+<section class="slide section-pad alt-bg" id="architecture" data-title="Architecture">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>08</span> System Architecture</div>
+    <h2 class="section-title" data-aos="fade-up">Engineered for scale,<br/>from one user to one million.</h2>
+
+    <div class="arch-diagram" data-aos="fade-up">
+      <div class="arch-node">Users</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">CDN</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Load Balancer</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">API Gateway</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Authentication</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Application Server</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Socket Server</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Redis</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Database</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node">Cloud Storage</div>
+      <div class="arch-arrow"></div>
+      <div class="arch-node end">Monitoring</div>
+    </div>
+
+    <div class="er-wrap" data-aos="fade-up">
+      <h3 class="er-title"><i class="fa-solid fa-diagram-project"></i> Core Data Model</h3>
+      <div class="er-grid">
+        <span class="er-pill">Users</span><span class="er-pill">Servers</span><span class="er-pill">Channels</span>
+        <span class="er-pill">Messages</span><span class="er-pill">Roles</span><span class="er-pill">Permissions</span>
+        <span class="er-pill">Invites</span><span class="er-pill">Sessions</span><span class="er-pill">Notifications</span>
+        <span class="er-pill">Files</span><span class="er-pill">Bots</span><span class="er-pill">Analytics</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 09 SECURITY ===================== -->
+<section class="slide section-pad" id="security" data-title="Security">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>09</span> Security</div>
+    <h2 class="section-title" data-aos="fade-up">Enterprise security,<br/>not an enterprise upsell.</h2>
+
+    <div class="security-grid">
+      <div class="sec-item" data-aos="fade-up"><i class="fa-solid fa-key"></i><span>OAuth</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="40"><i class="fa-solid fa-shield-halved"></i><span>JWT Sessions</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="80"><i class="fa-solid fa-mobile-screen-button"></i><span>MFA</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="120"><i class="fa-solid fa-lock"></i><span>HTTPS Everywhere</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="160"><i class="fa-solid fa-user-secret"></i><span>End-to-End Encryption</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="200"><i class="fa-solid fa-bug-slash"></i><span>OWASP Protection</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="240"><i class="fa-solid fa-gauge-high"></i><span>Rate Limiting</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="280"><i class="fa-solid fa-laptop-mobile"></i><span>Device Management</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="320"><i class="fa-solid fa-clipboard-list"></i><span>Audit Logs</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="360"><i class="fa-solid fa-box-archive"></i><span>Automated Backups</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="400"><i class="fa-solid fa-rotate"></i><span>Disaster Recovery</span></div>
+      <div class="sec-item" data-aos="fade-up" data-aos-delay="440"><i class="fa-solid fa-eye"></i><span>24/7 Monitoring</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 10 BUSINESS MODEL ===================== -->
+<section class="slide section-pad alt-bg" id="business" data-title="Business Model">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>10</span> Business Model</div>
+    <h2 class="section-title" data-aos="fade-up">Revenue that grows<br/>with our communities.</h2>
+
+    <div class="pricing-grid">
+      <div class="price-card glass" data-aos="fade-up">
+        <h4>Free</h4><div class="price">$0</div><p>Unlimited members, core chat &amp; voice</p>
+      </div>
+      <div class="price-card glass" data-aos="fade-up" data-aos-delay="60">
+        <h4>Premium</h4><div class="price">$0<span>/mo</span></div><p>HD streaming, custom themes, AI assistant</p>
+      </div>
+      <div class="price-card glass featured" data-aos="fade-up" data-aos-delay="120">
+        <span class="badge">Most Popular</span>
+        <h4>Business</h4><div class="price">$0<span>/seat</span></div><p>Workspaces, sprint tools, integrations</p>
+      </div>
+      <div class="price-card glass" data-aos="fade-up" data-aos-delay="180">
+        <h4>Enterprise</h4><div class="price">Custom</div><p>SSO, compliance, dedicated support</p>
+      </div>
+      <div class="price-card glass" data-aos="fade-up" data-aos-delay="240">
+        <h4>White Label</h4><div class="price">Custom</div><p>Fully branded deployment for partners</p>
+      </div>
+    </div>
+
+    <div class="revenue-streams" data-aos="fade-up">
+      <span class="stream-tag"><i class="fa-solid fa-robot"></i> AI Subscription</span>
+      <span class="stream-tag"><i class="fa-solid fa-store"></i> Marketplace</span>
+      <span class="stream-tag"><i class="fa-solid fa-code"></i> API Licensing</span>
+    </div>
+
+    <div class="chart-card glass" data-aos="fade-up">
+      <h4>Projected Revenue Mix (Year 3)</h4>
+      <canvas id="revenueChart" height="110"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11 ROADMAP ===================== -->
+<section class="slide section-pad" id="roadmap" data-title="Roadmap">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>11</span> Roadmap</div>
+    <h2 class="section-title" data-aos="fade-up">Five years.<br/>One platform, fully realized.</h2>
+
+    <div class="timeline">
+      <div class="timeline-item" data-aos="fade-up">
+        <div class="timeline-year">Year 1</div>
+        <div class="timeline-content glass"><h4>Core Platform</h4><p>Chat, voice, video, server tooling, mobile &amp; desktop apps launch.</p></div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="80">
+        <div class="timeline-year">Year 2</div>
+        <div class="timeline-content glass"><h4>AI Expansion</h4><p>AI assistant, translation, meeting summaries and smart moderation roll out.</p></div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="160">
+        <div class="timeline-year">Year 3</div>
+        <div class="timeline-content glass"><h4>Enterprise Growth</h4><p>SSO, compliance suite, analytics and dedicated enterprise support.</p></div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="240">
+        <div class="timeline-year">Year 4</div>
+        <div class="timeline-content glass"><h4>Global Marketplace</h4><p>Bots, themes, integrations marketplace; third-party developer platform.</p></div>
+      </div>
+      <div class="timeline-item" data-aos="fade-up" data-aos-delay="320">
+        <div class="timeline-year">Year 5</div>
+        <div class="timeline-content glass"><h4>Worldwide Platform</h4><p>Multi-region infrastructure, localization, white-label partner network.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 12 INVESTMENT ===================== -->
+<section class="slide section-pad alt-bg" id="invest" data-title="Investment">
+  <div class="section-inner">
+    <div class="section-label" data-aos="fade-right"><span>12</span> Investment Opportunity</div>
+    <h2 class="section-title" data-aos="fade-up">A category-defining<br/>opportunity.</h2>
+
+    <div class="invest-grid">
+      <div class="invest-card glass" data-aos="fade-up">
+        <h4><i class="fa-solid fa-globe"></i> Market Size</h4>
+        <p>The global team &amp; community communication market exceeds $45B and is growing as gaming, remote work and AI converge.</p>
+      </div>
+      <div class="invest-card glass" data-aos="fade-up" data-aos-delay="80">
+        <h4><i class="fa-solid fa-bullseye"></i> Target Market</h4>
+        <p>Gaming communities, startups, SMBs, enterprises, schools and creator economies — five markets, one acquisition funnel.</p>
+      </div>
+      <div class="invest-card glass" data-aos="fade-up" data-aos-delay="160">
+        <h4><i class="fa-solid fa-chess-knight"></i> Competitive Advantage</h4>
+        <p>The only platform built cross-audience from the ground up, with AI infrastructure as a core layer, not an add-on.</p>
+      </div>
+      <div class="invest-card glass" data-aos="fade-up" data-aos-delay="240">
+        <h4><i class="fa-solid fa-seedling"></i> Growth Strategy</h4>
+        <p>Community-led growth in gaming, top-down sales into enterprise, and a marketplace that compounds both.</p>
+      </div>
+      <div class="invest-card glass" data-aos="fade-up">
+        <h4><i class="fa-solid fa-sack-dollar"></i> Funding Usage</h4>
+        <p>40% engineering, 25% AI infrastructure, 20% go-to-market, 15% security &amp; compliance.</p>
+      </div>
+      <div class="invest-card glass" data-aos="fade-up" data-aos-delay="80">
+        <h4><i class="fa-solid fa-flag-checkered"></i> Milestones</h4>
+        <p>Public launch, 1M MAU, enterprise GA, marketplace launch, profitability.</p>
+      </div>
+    </div>
+
+    <div class="chart-card glass" data-aos="fade-up">
+      <h4>5-Year Revenue Forecast</h4>
+      <canvas id="forecastChart" height="110"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 13 CONTACT ===================== -->
+<section class="slide section-pad contact-slide" id="contact" data-title="Contact">
+  <canvas id="constellation2"></canvas>
+  <div class="section-inner contact-inner">
+    <div class="section-label" data-aos="fade-right"><span>13</span> Get In Touch</div>
+    <h2 class="section-title" data-aos="fade-up">Let's build the platform<br/>everyone's been waiting for.</h2>
+    <p class="section-lead" data-aos="fade-up" data-aos-delay="100">
+      Whether you're an investor, an enterprise partner, or leading a community of thousands —
+      we'd love to show you what NexusChat can do.
+    </p>
+
+    <div class="contact-grid" data-aos="fade-up" data-aos-delay="150">
+      <div class="contact-card glass">
+        <i class="fa-solid fa-envelope"></i>
+        <h4>Email</h4>
+        <p>partnerships@nexuschat.io</p>
+      </div>
+      <div class="contact-card glass">
+        <i class="fa-solid fa-phone"></i>
+        <h4>Call</h4>
+        <p>+1 (415) 555-0182</p>
+      </div>
+      <div class="contact-card glass qr-card">
+        <div class="qr-placeholder"><i class="fa-solid fa-qrcode"></i></div>
+        <p>Scan to open the live demo</p>
+      </div>
+    </div>
+
+    <div class="contact-actions" data-aos="fade-up" data-aos-delay="200">
+      <button class="btn btn-primary" id="ctaScheduleBtn"><span>Schedule a Walkthrough</span><i class="fa-solid fa-arrow-right"></i></button>
+      <button class="btn btn-glass" id="downloadProposalBtn2"><i class="fa-solid fa-file-arrow-down"></i><span>Download Proposal</span></button>
+    </div>
+
+    <div class="social-row" data-aos="fade-up" data-aos-delay="250">
+      <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="#" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+      <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+      <a href="#" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 NexusChat, Inc. All rights reserved.</span>
+      <span class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a> · <a href="#">Security</a></span>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<!-- ===================== DEMO MODAL ===================== -->
+<div class="modal-overlay" id="demoModal">
+  <div class="modal glass">
+    <button class="modal-close" id="modalClose"><i class="fa-solid fa-xmark"></i></button>
+    <div class="modal-video">
+      <i class="fa-solid fa-circle-play"></i>
+      <p>Demo reel coming soon — request early access to see NexusChat live.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== TOAST ===================== -->
+<div class="toast" id="toast"></div>
+
+<!-- ===================== SIDE DOTS NAV ===================== -->
+<nav class="dots-nav" id="dotsNav" aria-label="Slide navigation"></nav>
+
+<!-- Scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/AOS/2.3.4/aos.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
